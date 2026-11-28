@@ -14563,3 +14563,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-11-28T15:10:40Z,api_health,530,0.033580,down,3
 2026-11-28T15:10:40Z,ticker,530,0.021745,down,3
 2026-11-28T15:10:40Z,news,530,0.040391,down,3
+2026-11-28T15:20:20Z,home,530,0.050583,down,3
+2026-11-28T15:20:20Z,api_health,530,0.044911,down,3
+2026-11-28T15:20:20Z,ticker,530,0.051627,down,3
+2026-11-28T15:20:20Z,news,530,0.049829,down,3
