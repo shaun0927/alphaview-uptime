@@ -15143,3 +15143,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-11-29T15:57:07Z,api_health,530,0.052025,down,3
 2026-11-29T15:57:07Z,ticker,530,0.055007,down,3
 2026-11-29T15:57:07Z,news,530,0.058458,down,3
+2026-11-29T16:12:52Z,home,530,0.057038,down,3
+2026-11-29T16:12:52Z,api_health,530,0.054783,down,3
+2026-11-29T16:12:52Z,ticker,530,0.052493,down,3
+2026-11-29T16:12:52Z,news,530,0.059773,down,3
