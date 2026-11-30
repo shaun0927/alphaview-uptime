@@ -15699,3 +15699,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-11-30T17:55:10Z,api_health,530,0.044787,down,3
 2026-11-30T17:55:10Z,ticker,530,0.046140,down,3
 2026-11-30T17:55:10Z,news,530,0.045975,down,3
+2026-11-30T18:13:06Z,home,530,1.051728,down,3
+2026-11-30T18:13:06Z,api_health,530,0.069140,down,3
+2026-11-30T18:13:06Z,ticker,530,0.135719,down,3
+2026-11-30T18:13:06Z,news,530,0.067881,down,3
