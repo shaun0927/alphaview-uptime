@@ -15719,3 +15719,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-11-30T18:56:42Z,api_health,530,0.040283,down,3
 2026-11-30T18:56:42Z,ticker,530,0.042624,down,3
 2026-11-30T18:56:42Z,news,530,0.050579,down,3
+2026-11-30T19:10:32Z,home,530,0.068486,down,3
+2026-11-30T19:10:32Z,api_health,530,0.085896,down,3
+2026-11-30T19:10:32Z,ticker,530,0.073308,down,3
+2026-11-30T19:10:32Z,news,530,0.078265,down,3
