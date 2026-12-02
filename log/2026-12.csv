@@ -659,3 +659,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-02T19:51:29Z,api_health,530,0.150630,down,3
 2026-12-02T19:51:29Z,ticker,530,0.358998,down,3
 2026-12-02T19:51:29Z,news,530,0.145583,down,3
+2026-12-02T20:00:55Z,home,530,0.361146,down,3
+2026-12-02T20:00:55Z,api_health,530,0.338982,down,3
+2026-12-02T20:00:55Z,ticker,530,0.092734,down,3
+2026-12-02T20:00:55Z,news,530,0.112981,down,3
