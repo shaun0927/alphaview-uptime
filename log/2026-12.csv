@@ -443,3 +443,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-02T05:48:04Z,api_health,530,0.075656,down,3
 2026-12-02T05:48:04Z,ticker,530,0.073644,down,3
 2026-12-02T05:48:04Z,news,530,0.073151,down,3
+2026-12-02T05:57:47Z,home,530,0.054058,down,3
+2026-12-02T05:57:47Z,api_health,530,0.056866,down,3
+2026-12-02T05:57:47Z,ticker,530,0.077238,down,3
+2026-12-02T05:57:47Z,news,530,0.081204,down,3
