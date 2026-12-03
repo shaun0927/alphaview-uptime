@@ -919,3 +919,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-03T13:48:52Z,api_health,530,0.055956,down,3
 2026-12-03T13:48:52Z,ticker,530,0.045570,down,3
 2026-12-03T13:48:52Z,news,530,0.060443,down,3
+2026-12-03T13:58:16Z,home,530,0.046048,down,3
+2026-12-03T13:58:16Z,api_health,530,0.044218,down,3
+2026-12-03T13:58:16Z,ticker,530,0.048813,down,3
+2026-12-03T13:58:16Z,news,530,0.038652,down,3
