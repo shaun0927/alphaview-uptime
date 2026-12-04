@@ -1111,3 +1111,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-04T01:28:58Z,api_health,530,0.070479,down,3
 2026-12-04T01:28:58Z,ticker,530,0.048991,down,3
 2026-12-04T01:28:58Z,news,530,0.047536,down,3
+2026-12-04T01:50:29Z,home,530,0.046949,down,3
+2026-12-04T01:50:29Z,api_health,530,0.033686,down,3
+2026-12-04T01:50:29Z,ticker,530,0.038493,down,3
+2026-12-04T01:50:29Z,news,530,0.037517,down,3
