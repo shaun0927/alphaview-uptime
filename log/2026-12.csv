@@ -1743,3 +1743,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-05T05:59:29Z,api_health,530,0.036770,down,3
 2026-12-05T05:59:29Z,ticker,530,0.034459,down,3
 2026-12-05T05:59:29Z,news,530,0.033977,down,3
+2026-12-05T06:21:05Z,home,530,0.043599,down,3
+2026-12-05T06:21:05Z,api_health,530,0.041020,down,3
+2026-12-05T06:21:05Z,ticker,530,0.044421,down,3
+2026-12-05T06:21:05Z,news,530,0.044085,down,3
