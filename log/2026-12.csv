@@ -1903,3 +1903,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-05T12:54:14Z,api_health,530,0.051738,down,3
 2026-12-05T12:54:14Z,ticker,530,0.049806,down,3
 2026-12-05T12:54:14Z,news,530,0.040011,down,3
+2026-12-05T13:05:44Z,home,530,0.041884,down,3
+2026-12-05T13:05:44Z,api_health,530,0.058828,down,3
+2026-12-05T13:05:44Z,ticker,530,0.048233,down,3
+2026-12-05T13:05:44Z,news,530,0.041572,down,3
