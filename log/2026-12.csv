@@ -1939,3 +1939,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-05T14:21:58Z,api_health,530,0.038502,down,3
 2026-12-05T14:21:58Z,ticker,530,0.043079,down,3
 2026-12-05T14:21:58Z,news,530,0.054193,down,3
+2026-12-05T14:30:42Z,home,530,0.064880,down,3
+2026-12-05T14:30:42Z,api_health,530,0.063188,down,3
+2026-12-05T14:30:42Z,ticker,530,0.059128,down,3
+2026-12-05T14:30:42Z,news,530,0.053680,down,3
