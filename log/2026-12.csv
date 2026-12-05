@@ -1955,3 +1955,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-05T14:56:39Z,api_health,530,0.063285,down,3
 2026-12-05T14:56:39Z,ticker,530,0.078062,down,3
 2026-12-05T14:56:39Z,news,530,0.059672,down,3
+2026-12-05T15:11:20Z,home,530,0.068279,down,3
+2026-12-05T15:11:20Z,api_health,530,0.058726,down,3
+2026-12-05T15:11:20Z,ticker,530,0.064438,down,3
+2026-12-05T15:11:20Z,news,530,0.066308,down,3
