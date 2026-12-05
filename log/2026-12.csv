@@ -1963,3 +1963,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-05T15:21:10Z,api_health,530,0.049974,down,3
 2026-12-05T15:21:10Z,ticker,530,0.055316,down,3
 2026-12-05T15:21:10Z,news,530,0.054794,down,3
+2026-12-05T15:29:27Z,home,530,0.055579,down,3
+2026-12-05T15:29:27Z,api_health,530,0.044159,down,3
+2026-12-05T15:29:27Z,ticker,530,0.045771,down,3
+2026-12-05T15:29:27Z,news,530,0.041450,down,3
