@@ -3779,3 +3779,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-08T23:36:49Z,api_health,530,0.127918,down,3
 2026-12-08T23:36:49Z,ticker,530,0.120278,down,3
 2026-12-08T23:36:49Z,news,530,0.078561,down,3
+2026-12-08T23:45:32Z,home,530,0.061292,down,3
+2026-12-08T23:45:32Z,api_health,530,0.052895,down,3
+2026-12-08T23:45:32Z,ticker,530,0.051379,down,3
+2026-12-08T23:45:32Z,news,530,0.039921,down,3
