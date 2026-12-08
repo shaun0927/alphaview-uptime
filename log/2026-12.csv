@@ -3639,3 +3639,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-08T17:55:02Z,api_health,530,0.141120,down,3
 2026-12-08T17:55:02Z,ticker,530,0.124091,down,3
 2026-12-08T17:55:02Z,news,530,0.121487,down,3
+2026-12-08T18:11:40Z,home,530,0.057172,down,3
+2026-12-08T18:11:40Z,api_health,530,0.068274,down,3
+2026-12-08T18:11:40Z,ticker,530,0.060504,down,3
+2026-12-08T18:11:40Z,news,530,0.073857,down,3
