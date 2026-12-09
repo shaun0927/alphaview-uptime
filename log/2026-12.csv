@@ -3883,3 +3883,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-09T05:24:24Z,api_health,530,0.048736,down,3
 2026-12-09T05:24:24Z,ticker,530,0.043488,down,3
 2026-12-09T05:24:24Z,news,530,0.048301,down,3
+2026-12-09T05:37:53Z,home,530,0.071414,down,3
+2026-12-09T05:37:53Z,api_health,530,0.051182,down,3
+2026-12-09T05:37:53Z,ticker,530,0.063158,down,3
+2026-12-09T05:37:53Z,news,530,0.056023,down,3
