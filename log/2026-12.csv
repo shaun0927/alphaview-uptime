@@ -4219,3 +4219,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-09T22:38:33Z,api_health,530,0.036205,down,3
 2026-12-09T22:38:33Z,ticker,530,0.049799,down,3
 2026-12-09T22:38:33Z,news,530,0.044143,down,3
+2026-12-09T22:47:53Z,home,530,0.138691,down,3
+2026-12-09T22:47:53Z,api_health,530,0.136429,down,3
+2026-12-09T22:47:53Z,ticker,530,0.143802,down,3
+2026-12-09T22:47:53Z,news,530,0.178649,down,3
