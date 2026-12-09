@@ -4063,3 +4063,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-09T15:16:13Z,api_health,530,0.069950,down,3
 2026-12-09T15:16:13Z,ticker,530,0.071065,down,3
 2026-12-09T15:16:13Z,news,530,0.071628,down,3
+2026-12-09T15:29:55Z,home,530,0.072036,down,3
+2026-12-09T15:29:55Z,api_health,530,0.064587,down,3
+2026-12-09T15:29:55Z,ticker,530,0.145812,down,3
+2026-12-09T15:29:55Z,news,530,0.156495,down,3
