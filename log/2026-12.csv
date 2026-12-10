@@ -4663,3 +4663,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-10T22:58:00Z,api_health,530,0.112116,down,3
 2026-12-10T22:58:00Z,ticker,530,0.126174,down,3
 2026-12-10T22:58:00Z,news,530,0.073317,down,3
+2026-12-10T23:14:34Z,home,530,0.043635,down,3
+2026-12-10T23:14:34Z,api_health,530,0.043982,down,3
+2026-12-10T23:14:34Z,ticker,530,0.048889,down,3
+2026-12-10T23:14:34Z,news,530,0.052515,down,3
