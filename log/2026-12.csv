@@ -4423,3 +4423,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-10T10:51:59Z,api_health,530,0.045651,down,3
 2026-12-10T10:51:59Z,ticker,530,0.038227,down,3
 2026-12-10T10:51:59Z,news,530,0.035462,down,3
+2026-12-10T11:01:03Z,home,530,0.046104,down,3
+2026-12-10T11:01:03Z,api_health,530,0.039844,down,3
+2026-12-10T11:01:03Z,ticker,530,0.041732,down,3
+2026-12-10T11:01:03Z,news,530,0.041947,down,3
