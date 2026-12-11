@@ -5059,3 +5059,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-11T20:53:50Z,api_health,530,0.035293,down,3
 2026-12-11T20:53:50Z,ticker,530,0.061159,down,3
 2026-12-11T20:53:50Z,news,530,0.040127,down,3
+2026-12-11T21:05:48Z,home,530,0.169897,down,3
+2026-12-11T21:05:48Z,api_health,530,0.116103,down,3
+2026-12-11T21:05:48Z,ticker,530,0.156486,down,3
+2026-12-11T21:05:48Z,news,530,0.247060,down,3
