@@ -5003,3 +5003,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-11T18:18:03Z,api_health,530,0.069498,down,3
 2026-12-11T18:18:03Z,ticker,530,0.058636,down,3
 2026-12-11T18:18:03Z,news,530,0.061460,down,3
+2026-12-11T18:33:08Z,home,530,0.071189,down,3
+2026-12-11T18:33:08Z,api_health,530,0.150539,down,3
+2026-12-11T18:33:08Z,ticker,530,0.074755,down,3
+2026-12-11T18:33:08Z,news,530,0.085554,down,3
