@@ -5883,3 +5883,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-13T14:46:55Z,api_health,530,0.046157,down,3
 2026-12-13T14:46:55Z,ticker,530,0.043375,down,3
 2026-12-13T14:46:55Z,news,530,0.044299,down,3
+2026-12-13T14:55:44Z,home,530,0.049399,down,3
+2026-12-13T14:55:44Z,api_health,530,0.038429,down,3
+2026-12-13T14:55:44Z,ticker,530,0.053126,down,3
+2026-12-13T14:55:44Z,news,530,0.051732,down,3
