@@ -5703,3 +5703,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-13T05:41:55Z,api_health,530,0.047259,down,3
 2026-12-13T05:41:55Z,ticker,530,0.048986,down,3
 2026-12-13T05:41:55Z,news,530,0.059582,down,3
+2026-12-13T05:50:53Z,home,530,0.044114,down,3
+2026-12-13T05:50:53Z,api_health,530,0.032753,down,3
+2026-12-13T05:50:53Z,ticker,530,0.043381,down,3
+2026-12-13T05:50:53Z,news,530,0.043287,down,3
