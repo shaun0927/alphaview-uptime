@@ -6119,3 +6119,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-14T02:47:50Z,api_health,530,0.058975,down,3
 2026-12-14T02:47:50Z,ticker,530,0.051148,down,3
 2026-12-14T02:47:50Z,news,530,0.070454,down,3
+2026-12-14T02:56:52Z,home,530,0.057785,down,3
+2026-12-14T02:56:52Z,api_health,530,0.103145,down,3
+2026-12-14T02:56:52Z,ticker,530,0.077087,down,3
+2026-12-14T02:56:52Z,news,530,0.088408,down,3
