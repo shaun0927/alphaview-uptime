@@ -6759,3 +6759,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-15T15:32:55Z,api_health,530,0.137232,down,3
 2026-12-15T15:32:55Z,ticker,530,0.119116,down,3
 2026-12-15T15:32:55Z,news,530,0.141013,down,3
+2026-12-15T15:43:07Z,home,530,0.068097,down,3
+2026-12-15T15:43:07Z,api_health,530,0.068749,down,3
+2026-12-15T15:43:07Z,ticker,530,0.078730,down,3
+2026-12-15T15:43:07Z,news,530,0.070657,down,3
