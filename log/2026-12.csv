@@ -6523,3 +6523,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-15T01:55:55Z,api_health,530,0.061827,down,3
 2026-12-15T01:55:55Z,ticker,530,0.066115,down,3
 2026-12-15T01:55:55Z,news,530,0.073622,down,3
+2026-12-15T02:19:40Z,home,530,0.197972,down,3
+2026-12-15T02:19:40Z,api_health,530,0.114838,down,3
+2026-12-15T02:19:40Z,ticker,530,0.041233,down,3
+2026-12-15T02:19:40Z,news,530,0.080354,down,3
