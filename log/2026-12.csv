@@ -8043,3 +8043,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-17T22:04:13Z,api_health,530,0.049396,down,3
 2026-12-17T22:04:13Z,ticker,530,0.064361,down,3
 2026-12-17T22:04:13Z,news,530,0.120353,down,3
+2026-12-17T22:12:39Z,home,530,0.110669,down,3
+2026-12-17T22:12:39Z,api_health,530,0.053709,down,3
+2026-12-17T22:12:39Z,ticker,530,0.060983,down,3
+2026-12-17T22:12:39Z,news,530,0.064937,down,3
