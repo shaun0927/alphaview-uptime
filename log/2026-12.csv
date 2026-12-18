@@ -8123,3 +8123,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-18T01:38:56Z,api_health,530,0.045649,down,3
 2026-12-18T01:38:56Z,ticker,530,0.092527,down,3
 2026-12-18T01:38:56Z,news,530,0.065384,down,3
+2026-12-18T01:47:40Z,home,530,0.055025,down,3
+2026-12-18T01:47:40Z,api_health,530,0.039038,down,3
+2026-12-18T01:47:40Z,ticker,530,0.042874,down,3
+2026-12-18T01:47:40Z,news,530,0.042977,down,3
