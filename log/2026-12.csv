@@ -8143,3 +8143,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-18T02:34:58Z,api_health,530,0.062101,down,3
 2026-12-18T02:34:58Z,ticker,530,0.046006,down,3
 2026-12-18T02:34:58Z,news,530,0.043187,down,3
+2026-12-18T02:43:25Z,home,530,0.045178,down,3
+2026-12-18T02:43:25Z,api_health,530,0.042431,down,3
+2026-12-18T02:43:25Z,ticker,530,0.048888,down,3
+2026-12-18T02:43:25Z,news,530,0.029805,down,3
