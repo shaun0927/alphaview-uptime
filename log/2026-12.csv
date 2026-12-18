@@ -8623,3 +8623,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-18T22:06:49Z,api_health,530,0.046920,down,3
 2026-12-18T22:06:49Z,ticker,530,0.106668,down,3
 2026-12-18T22:06:49Z,news,530,0.084893,down,3
+2026-12-18T22:15:28Z,home,530,0.046944,down,3
+2026-12-18T22:15:28Z,api_health,530,0.038951,down,3
+2026-12-18T22:15:28Z,ticker,530,0.036055,down,3
+2026-12-18T22:15:28Z,news,530,0.046367,down,3
