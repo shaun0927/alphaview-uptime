@@ -8219,3 +8219,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-18T05:40:58Z,api_health,530,0.036750,down,3
 2026-12-18T05:40:58Z,ticker,530,0.040210,down,3
 2026-12-18T05:40:58Z,news,530,0.039239,down,3
+2026-12-18T05:49:27Z,home,530,0.046741,down,3
+2026-12-18T05:49:27Z,api_health,530,0.046808,down,3
+2026-12-18T05:49:27Z,ticker,530,0.058111,down,3
+2026-12-18T05:49:27Z,news,530,0.042788,down,3
