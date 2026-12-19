@@ -9079,3 +9079,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-19T16:28:00Z,api_health,530,0.060334,down,3
 2026-12-19T16:28:00Z,ticker,530,0.050689,down,3
 2026-12-19T16:28:00Z,news,530,0.063722,down,3
+2026-12-19T16:36:35Z,home,530,0.048066,down,3
+2026-12-19T16:36:35Z,api_health,530,0.039916,down,3
+2026-12-19T16:36:35Z,ticker,530,0.045776,down,3
+2026-12-19T16:36:35Z,news,530,0.049574,down,3
