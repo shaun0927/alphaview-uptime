@@ -9719,3 +9719,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-20T18:38:21Z,api_health,530,0.046267,down,3
 2026-12-20T18:38:21Z,ticker,530,0.073359,down,3
 2026-12-20T18:38:21Z,news,530,0.064061,down,3
+2026-12-20T18:48:16Z,home,530,0.048174,down,3
+2026-12-20T18:48:16Z,api_health,530,0.051469,down,3
+2026-12-20T18:48:16Z,ticker,530,0.066090,down,3
+2026-12-20T18:48:16Z,news,530,0.041726,down,3
