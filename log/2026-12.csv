@@ -9543,3 +9543,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-20T10:58:59Z,api_health,530,0.039189,down,3
 2026-12-20T10:58:59Z,ticker,530,0.045376,down,3
 2026-12-20T10:58:59Z,news,530,0.045530,down,3
+2026-12-20T11:09:34Z,home,530,0.049888,down,3
+2026-12-20T11:09:34Z,api_health,530,0.041716,down,3
+2026-12-20T11:09:34Z,ticker,530,0.042927,down,3
+2026-12-20T11:09:34Z,news,530,0.037833,down,3
