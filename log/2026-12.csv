@@ -9459,3 +9459,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-20T07:44:37Z,api_health,530,0.038703,down,3
 2026-12-20T07:44:37Z,ticker,530,0.052592,down,3
 2026-12-20T07:44:37Z,news,530,0.040908,down,3
+2026-12-20T07:52:56Z,home,530,0.040426,down,3
+2026-12-20T07:52:56Z,api_health,530,0.043298,down,3
+2026-12-20T07:52:56Z,ticker,530,0.042169,down,3
+2026-12-20T07:52:56Z,news,530,0.031265,down,3
