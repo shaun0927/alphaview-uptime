@@ -9839,3 +9839,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-20T23:43:34Z,api_health,530,0.063710,down,3
 2026-12-20T23:43:34Z,ticker,530,0.043427,down,3
 2026-12-20T23:43:34Z,news,530,0.078724,down,3
+2026-12-20T23:55:00Z,home,530,0.043462,down,3
+2026-12-20T23:55:00Z,api_health,530,0.043105,down,3
+2026-12-20T23:55:00Z,ticker,530,0.051199,down,3
+2026-12-20T23:55:00Z,news,530,0.035116,down,3
