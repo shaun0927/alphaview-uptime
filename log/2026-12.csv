@@ -9663,3 +9663,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-20T15:58:35Z,api_health,530,0.063305,down,3
 2026-12-20T15:58:35Z,ticker,530,0.059841,down,3
 2026-12-20T15:58:35Z,news,530,0.084919,down,3
+2026-12-20T16:17:52Z,home,530,0.041755,down,3
+2026-12-20T16:17:52Z,api_health,530,0.037465,down,3
+2026-12-20T16:17:52Z,ticker,530,0.036961,down,3
+2026-12-20T16:17:52Z,news,530,0.034695,down,3
