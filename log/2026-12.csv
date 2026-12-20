@@ -9763,3 +9763,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-20T20:29:16Z,api_health,530,0.038143,down,3
 2026-12-20T20:29:16Z,ticker,530,0.050159,down,3
 2026-12-20T20:29:16Z,news,530,0.068846,down,3
+2026-12-20T20:41:06Z,home,530,0.148082,down,3
+2026-12-20T20:41:06Z,api_health,530,0.039804,down,3
+2026-12-20T20:41:06Z,ticker,530,0.069737,down,3
+2026-12-20T20:41:06Z,news,530,0.058968,down,3
