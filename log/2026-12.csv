@@ -9783,3 +9783,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-20T21:21:36Z,api_health,530,0.054183,down,3
 2026-12-20T21:21:36Z,ticker,530,0.197059,down,3
 2026-12-20T21:21:36Z,news,530,0.120401,down,3
+2026-12-20T21:30:13Z,home,530,0.084444,down,3
+2026-12-20T21:30:13Z,api_health,530,0.078013,down,3
+2026-12-20T21:30:13Z,ticker,530,0.080322,down,3
+2026-12-20T21:30:13Z,news,530,0.082321,down,3
