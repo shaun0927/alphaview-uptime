@@ -9823,3 +9823,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-20T23:03:32Z,api_health,530,0.046656,down,3
 2026-12-20T23:03:32Z,ticker,530,0.036218,down,3
 2026-12-20T23:03:32Z,news,530,0.036301,down,3
+2026-12-20T23:16:14Z,home,530,0.030801,down,3
+2026-12-20T23:16:14Z,api_health,530,0.032900,down,3
+2026-12-20T23:16:14Z,ticker,530,0.046718,down,3
+2026-12-20T23:16:14Z,news,530,0.039040,down,3
