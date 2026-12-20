@@ -9499,3 +9499,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-20T09:22:15Z,api_health,530,0.041404,down,3
 2026-12-20T09:22:15Z,ticker,530,0.052202,down,3
 2026-12-20T09:22:15Z,news,530,0.044696,down,3
+2026-12-20T09:30:23Z,home,530,0.043478,down,3
+2026-12-20T09:30:23Z,api_health,530,0.035022,down,3
+2026-12-20T09:30:23Z,ticker,530,0.038100,down,3
+2026-12-20T09:30:23Z,news,530,0.036477,down,3
