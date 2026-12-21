@@ -10243,3 +10243,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-21T18:25:08Z,api_health,530,0.073705,down,3
 2026-12-21T18:25:08Z,ticker,530,0.103899,down,3
 2026-12-21T18:25:08Z,news,530,0.089312,down,3
+2026-12-21T18:34:45Z,home,530,0.082024,down,3
+2026-12-21T18:34:45Z,api_health,530,0.049703,down,3
+2026-12-21T18:34:45Z,ticker,530,0.070930,down,3
+2026-12-21T18:34:45Z,news,530,0.104750,down,3
