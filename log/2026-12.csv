@@ -10563,3 +10563,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-22T07:58:42Z,api_health,530,0.049069,down,3
 2026-12-22T07:58:42Z,ticker,530,0.044597,down,3
 2026-12-22T07:58:42Z,news,530,0.045041,down,3
+2026-12-22T08:15:48Z,home,530,0.046009,down,3
+2026-12-22T08:15:48Z,api_health,530,0.052732,down,3
+2026-12-22T08:15:48Z,ticker,530,0.043467,down,3
+2026-12-22T08:15:48Z,news,530,0.047670,down,3
