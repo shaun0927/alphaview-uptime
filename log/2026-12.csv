@@ -11143,3 +11143,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-23T08:37:06Z,api_health,530,0.038230,down,3
 2026-12-23T08:37:06Z,ticker,530,0.052033,down,3
 2026-12-23T08:37:06Z,news,530,0.046535,down,3
+2026-12-23T08:45:37Z,home,530,0.033052,down,3
+2026-12-23T08:45:37Z,api_health,530,0.046561,down,3
+2026-12-23T08:45:37Z,ticker,530,0.042962,down,3
+2026-12-23T08:45:37Z,news,530,0.047718,down,3
