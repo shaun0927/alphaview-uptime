@@ -11099,3 +11099,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-23T06:39:49Z,api_health,530,0.044091,down,3
 2026-12-23T06:39:49Z,ticker,530,0.057578,down,3
 2026-12-23T06:39:49Z,news,530,0.042418,down,3
+2026-12-23T06:49:33Z,home,530,0.045585,down,3
+2026-12-23T06:49:33Z,api_health,530,0.041381,down,3
+2026-12-23T06:49:33Z,ticker,530,0.065805,down,3
+2026-12-23T06:49:33Z,news,530,0.050712,down,3
