@@ -12039,3 +12039,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-24T21:45:33Z,api_health,530,0.054788,down,3
 2026-12-24T21:45:33Z,ticker,530,0.039706,down,3
 2026-12-24T21:45:33Z,news,530,0.035509,down,3
+2026-12-24T21:53:56Z,home,530,0.052698,down,3
+2026-12-24T21:53:56Z,api_health,530,0.056565,down,3
+2026-12-24T21:53:56Z,ticker,530,0.055860,down,3
+2026-12-24T21:53:56Z,news,530,0.058921,down,3
