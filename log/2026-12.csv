@@ -12455,3 +12455,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-25T15:37:36Z,api_health,530,0.033794,down,3
 2026-12-25T15:37:36Z,ticker,530,0.045636,down,3
 2026-12-25T15:37:36Z,news,530,0.052242,down,3
+2026-12-25T15:46:01Z,home,530,0.051577,down,3
+2026-12-25T15:46:01Z,api_health,530,0.059348,down,3
+2026-12-25T15:46:01Z,ticker,530,0.062196,down,3
+2026-12-25T15:46:01Z,news,530,0.048517,down,3
