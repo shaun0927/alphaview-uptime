@@ -12463,3 +12463,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-25T15:54:27Z,api_health,530,0.048491,down,3
 2026-12-25T15:54:27Z,ticker,530,0.048189,down,3
 2026-12-25T15:54:27Z,news,530,0.051271,down,3
+2026-12-25T16:06:49Z,home,530,0.039331,down,3
+2026-12-25T16:06:49Z,api_health,530,0.032718,down,3
+2026-12-25T16:06:49Z,ticker,530,0.029609,down,3
+2026-12-25T16:06:49Z,news,530,0.030780,down,3
