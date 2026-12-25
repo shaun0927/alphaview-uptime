@@ -12659,3 +12659,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-25T23:31:04Z,api_health,530,0.072751,down,3
 2026-12-25T23:31:04Z,ticker,530,0.059877,down,3
 2026-12-25T23:31:04Z,news,530,0.054058,down,3
+2026-12-25T23:39:26Z,home,530,0.033568,down,3
+2026-12-25T23:39:26Z,api_health,530,0.052637,down,3
+2026-12-25T23:39:26Z,ticker,530,0.052528,down,3
+2026-12-25T23:39:26Z,news,530,0.055843,down,3
