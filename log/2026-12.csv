@@ -12543,3 +12543,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-25T19:07:49Z,api_health,530,0.042963,down,3
 2026-12-25T19:07:49Z,ticker,530,0.038889,down,3
 2026-12-25T19:07:49Z,news,530,0.041993,down,3
+2026-12-25T19:16:20Z,home,530,0.056725,down,3
+2026-12-25T19:16:20Z,api_health,530,0.048725,down,3
+2026-12-25T19:16:20Z,ticker,530,0.036887,down,3
+2026-12-25T19:16:20Z,news,530,0.051791,down,3
