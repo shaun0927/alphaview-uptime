@@ -12779,3 +12779,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-26T04:53:56Z,api_health,530,0.041381,down,3
 2026-12-26T04:53:56Z,ticker,530,0.049598,down,3
 2026-12-26T04:53:56Z,news,530,0.044967,down,3
+2026-12-26T05:04:41Z,home,530,0.061542,down,3
+2026-12-26T05:04:41Z,api_health,530,0.033441,down,3
+2026-12-26T05:04:41Z,ticker,530,0.047356,down,3
+2026-12-26T05:04:41Z,news,530,0.048675,down,3
