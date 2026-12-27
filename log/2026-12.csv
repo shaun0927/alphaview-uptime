@@ -13743,3 +13743,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-27T19:36:04Z,api_health,530,0.043796,down,3
 2026-12-27T19:36:04Z,ticker,530,0.057837,down,3
 2026-12-27T19:36:04Z,news,530,0.044306,down,3
+2026-12-27T19:44:21Z,home,530,0.030650,down,3
+2026-12-27T19:44:21Z,api_health,530,0.032803,down,3
+2026-12-27T19:44:21Z,ticker,530,0.042833,down,3
+2026-12-27T19:44:21Z,news,530,0.039689,down,3
