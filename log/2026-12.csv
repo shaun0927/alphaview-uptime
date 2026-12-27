@@ -13759,3 +13759,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-27T20:13:09Z,api_health,530,0.044764,down,3
 2026-12-27T20:13:09Z,ticker,530,0.032066,down,3
 2026-12-27T20:13:09Z,news,530,0.039076,down,3
+2026-12-27T20:22:43Z,home,530,0.053904,down,3
+2026-12-27T20:22:43Z,api_health,530,0.052705,down,3
+2026-12-27T20:22:43Z,ticker,530,0.070855,down,3
+2026-12-27T20:22:43Z,news,530,0.057737,down,3
