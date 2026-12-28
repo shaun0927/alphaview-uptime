@@ -14139,3 +14139,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-28T13:42:49Z,api_health,530,0.058350,down,3
 2026-12-28T13:42:49Z,ticker,530,0.049514,down,3
 2026-12-28T13:42:49Z,news,530,0.064201,down,3
+2026-12-28T13:51:23Z,home,530,0.068255,down,3
+2026-12-28T13:51:23Z,api_health,530,0.057468,down,3
+2026-12-28T13:51:23Z,ticker,530,0.071709,down,3
+2026-12-28T13:51:23Z,news,530,0.067591,down,3
