@@ -14103,3 +14103,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-28T11:58:15Z,api_health,530,0.039195,down,3
 2026-12-28T11:58:15Z,ticker,530,0.040027,down,3
 2026-12-28T11:58:15Z,news,530,0.035587,down,3
+2026-12-28T12:17:19Z,home,530,0.024293,down,3
+2026-12-28T12:17:19Z,api_health,530,0.036920,down,3
+2026-12-28T12:17:19Z,ticker,530,0.040692,down,3
+2026-12-28T12:17:19Z,news,530,0.034947,down,3
