@@ -14163,3 +14163,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-28T14:42:27Z,api_health,530,0.107031,down,3
 2026-12-28T14:42:27Z,ticker,530,0.064488,down,3
 2026-12-28T14:42:27Z,news,530,0.076864,down,3
+2026-12-28T14:50:38Z,home,530,0.059079,down,3
+2026-12-28T14:50:38Z,api_health,530,0.033297,down,3
+2026-12-28T14:50:38Z,ticker,530,0.044326,down,3
+2026-12-28T14:50:38Z,news,530,0.039318,down,3
