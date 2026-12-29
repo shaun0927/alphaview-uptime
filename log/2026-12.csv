@@ -14443,3 +14443,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-29T03:59:37Z,api_health,530,0.052680,down,3
 2026-12-29T03:59:37Z,ticker,530,0.057988,down,3
 2026-12-29T03:59:37Z,news,530,0.078457,down,3
+2026-12-29T04:23:55Z,home,530,0.044458,down,3
+2026-12-29T04:23:55Z,api_health,530,0.042304,down,3
+2026-12-29T04:23:55Z,ticker,530,0.041915,down,3
+2026-12-29T04:23:55Z,news,530,0.045906,down,3
