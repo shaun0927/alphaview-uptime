@@ -15363,3 +15363,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-30T19:44:15Z,api_health,530,0.046259,down,3
 2026-12-30T19:44:15Z,ticker,530,0.059073,down,3
 2026-12-30T19:44:15Z,news,530,0.059000,down,3
+2026-12-30T19:52:13Z,home,530,0.094863,down,3
+2026-12-30T19:52:13Z,api_health,530,0.081100,down,3
+2026-12-30T19:52:13Z,ticker,530,0.080888,down,3
+2026-12-30T19:52:13Z,news,530,0.079372,down,3
