@@ -15439,3 +15439,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-30T22:40:05Z,api_health,530,0.031338,down,3
 2026-12-30T22:40:05Z,ticker,530,0.034312,down,3
 2026-12-30T22:40:05Z,news,530,0.046887,down,3
+2026-12-30T22:48:24Z,home,530,0.049346,down,3
+2026-12-30T22:48:24Z,api_health,530,0.045412,down,3
+2026-12-30T22:48:24Z,ticker,530,0.050528,down,3
+2026-12-30T22:48:24Z,news,530,0.055914,down,3
