@@ -15983,3 +15983,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2026-12-31T21:39:12Z,api_health,530,0.042222,down,3
 2026-12-31T21:39:12Z,ticker,530,0.049904,down,3
 2026-12-31T21:39:12Z,news,530,0.047841,down,3
+2026-12-31T21:47:49Z,home,530,0.053980,down,3
+2026-12-31T21:47:49Z,api_health,530,0.038480,down,3
+2026-12-31T21:47:49Z,ticker,530,0.042221,down,3
+2026-12-31T21:47:49Z,news,530,0.050500,down,3
