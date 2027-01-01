@@ -339,3 +339,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2027-01-01T14:59:04Z,api_health,530,0.049516,down,3
 2027-01-01T14:59:04Z,ticker,530,0.052324,down,3
 2027-01-01T14:59:04Z,news,530,0.052596,down,3
+2027-01-01T15:11:27Z,home,530,0.058881,down,3
+2027-01-01T15:11:27Z,api_health,530,0.049785,down,3
+2027-01-01T15:11:27Z,ticker,530,0.053471,down,3
+2027-01-01T15:11:27Z,news,530,0.045114,down,3
