@@ -491,3 +491,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2027-01-01T20:53:15Z,api_health,530,0.034821,down,3
 2027-01-01T20:53:15Z,ticker,530,0.024475,down,3
 2027-01-01T20:53:15Z,news,530,0.034899,down,3
+2027-01-01T21:02:38Z,home,530,0.053445,down,3
+2027-01-01T21:02:38Z,api_health,530,0.057082,down,3
+2027-01-01T21:02:38Z,ticker,530,0.050366,down,3
+2027-01-01T21:02:38Z,news,530,0.052818,down,3
