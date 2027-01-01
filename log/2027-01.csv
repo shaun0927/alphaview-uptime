@@ -483,3 +483,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2027-01-01T20:36:37Z,api_health,530,0.054035,down,3
 2027-01-01T20:36:37Z,ticker,530,0.048030,down,3
 2027-01-01T20:36:37Z,news,530,0.048024,down,3
+2027-01-01T20:45:03Z,home,530,0.062606,down,3
+2027-01-01T20:45:03Z,api_health,530,0.058686,down,3
+2027-01-01T20:45:03Z,ticker,530,0.057515,down,3
+2027-01-01T20:45:03Z,news,530,0.044265,down,3
