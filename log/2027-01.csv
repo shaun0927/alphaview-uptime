@@ -583,3 +583,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2027-01-02T00:45:55Z,api_health,530,0.030539,down,3
 2027-01-02T00:45:55Z,ticker,530,0.056636,down,3
 2027-01-02T00:45:55Z,news,530,0.055780,down,3
+2027-01-02T00:54:30Z,home,530,0.051437,down,3
+2027-01-02T00:54:30Z,api_health,530,0.062132,down,3
+2027-01-02T00:54:30Z,ticker,530,0.039930,down,3
+2027-01-02T00:54:30Z,news,530,0.053780,down,3
