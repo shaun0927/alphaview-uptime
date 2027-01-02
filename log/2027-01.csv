@@ -819,3 +819,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2027-01-02T10:26:53Z,api_health,530,0.031360,down,3
 2027-01-02T10:26:53Z,ticker,530,0.055716,down,3
 2027-01-02T10:26:53Z,news,530,0.044675,down,3
+2027-01-02T10:35:49Z,home,530,0.050874,down,3
+2027-01-02T10:35:49Z,api_health,530,0.035892,down,3
+2027-01-02T10:35:49Z,ticker,530,0.043759,down,3
+2027-01-02T10:35:49Z,news,530,0.051735,down,3
