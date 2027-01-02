@@ -579,3 +579,7 @@ ts_utc,target,http_code,seconds,state,attempts
 2027-01-02T00:29:46Z,api_health,530,0.030328,down,3
 2027-01-02T00:29:46Z,ticker,530,0.034298,down,3
 2027-01-02T00:29:46Z,news,530,0.031068,down,3
+2027-01-02T00:45:55Z,home,530,0.064031,down,3
+2027-01-02T00:45:55Z,api_health,530,0.030539,down,3
+2027-01-02T00:45:55Z,ticker,530,0.056636,down,3
+2027-01-02T00:45:55Z,news,530,0.055780,down,3
